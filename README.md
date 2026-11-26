@@ -25,6 +25,7 @@
 |---|---|---|---|---|
 | 1 | 2026-11-25 | 1. 기초 | 보안 기본 틀 (CIA, AAA, 최소 권한, 심층 방어, 공격 표면, 공동 책임 모델) | [00-security-principles](01-foundations/00-security-principles.md) |
 | 2 | 2026-11-25 | 0. 랩 구축 | 저장소 구조, 랩·AWS·회사 점검 진행 방식 결정 | [00-lab-setup](00-lab-setup/README.md) |
+| 3 | 2026-11-26 | 1. 기초 | 네트워크 보안 ① TCP/IP를 공격자 눈으로 보기, Wireshark 읽는 법 | [01-tcp-ip-attacker-view](01-foundations/network/01-tcp-ip-attacker-view.md) |
 
 ## 주요 산출물
 <!-- 단계별 대표 결과물 링크를 여기에 추가 -->
